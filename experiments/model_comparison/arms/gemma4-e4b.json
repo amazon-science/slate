@@ -1,0 +1,18 @@
+{
+ "arms": [
+  {
+   "name": "gemma4-e4b.decision",
+   "pair": "gemma4-e4b",
+   "repo": "StrandsAgents/strands-decider-E4B-gemma4-v1-2610",
+   "revision": "1344d44397c457f3be34b8ff15c593b41248c6bf",
+   "kind": "strands"
+  },
+  {
+   "name": "gemma4-e4b.backbone",
+   "pair": "gemma4-e4b",
+   "kind": "backbone",
+   "repo": "google/gemma-4-E4B-it",
+   "revision": "ee0ef6023621cff504d758262d4e04895a5af4a2"
+  }
+ ]
+}

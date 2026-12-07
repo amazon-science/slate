@@ -1,0 +1,9 @@
+transformers==5.19.0
+peft==0.21.0
+accelerate>=1.12
+safetensors>=0.6
+huggingface_hub[hf_xet]>=1.5
+numpy
+pydantic>=2.7
+strands-decider==0.2.0
+jevify @ git+https://github.com/uspraveen/Jevify@a1308666b5460291772161260f43ed95afa65815

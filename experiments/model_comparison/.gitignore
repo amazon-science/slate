@@ -1,0 +1,4 @@
+items.jsonl
+out/
+__pycache__/
+.env

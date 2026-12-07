@@ -1,0 +1,20 @@
+{
+ "arms": [
+  {
+   "name": "qwen3-4b.decision",
+   "pair": "qwen3-4b",
+   "repo": "JevAgentHarness/AgentDecision-4B",
+   "revision": "f0e13bab484cba2f0dcd609be00253c0009686be",
+   "kind": "agentdecision",
+   "base": "Qwen/Qwen3-4B",
+   "base_revision": "1cfa9a7208912126459214e8b04321603b3df60c"
+  },
+  {
+   "name": "qwen3-4b.backbone",
+   "pair": "qwen3-4b",
+   "kind": "backbone",
+   "repo": "Qwen/Qwen3-4B",
+   "revision": "1cfa9a7208912126459214e8b04321603b3df60c"
+  }
+ ]
+}

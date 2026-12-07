@@ -1,0 +1,18 @@
+{
+ "arms": [
+  {
+   "name": "gemma4-12b.decision",
+   "pair": "gemma4-12b",
+   "repo": "StrandsAgents/strands-decider-12B-gemma4-v1-2610",
+   "revision": "1202634aec54c890c3e11b8747db62195f116006",
+   "kind": "strands"
+  },
+  {
+   "name": "gemma4-12b.backbone",
+   "pair": "gemma4-12b",
+   "kind": "backbone",
+   "repo": "google/gemma-4-12B-it",
+   "revision": "43c9d014b231474fa7212dbb48a762566c2b255d"
+  }
+ ]
+}

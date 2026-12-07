@@ -1,0 +1,18 @@
+{
+ "arms": [
+  {
+   "name": "smollm3-3b.decision",
+   "pair": "smollm3-3b",
+   "repo": "Praveenrajus/jevify-smollm3-3b-apo-readout",
+   "revision": "553e4965db3c2f0a39e39578b00b8f0d7454eb8d",
+   "kind": "jevify"
+  },
+  {
+   "name": "smollm3-3b.backbone",
+   "pair": "smollm3-3b",
+   "kind": "backbone",
+   "repo": "HuggingFaceTB/SmolLM3-3B-checkpoints",
+   "revision": "cfb32d505f5025ec9be4e704f70cfbf5bdf8da94"
+  }
+ ]
+}

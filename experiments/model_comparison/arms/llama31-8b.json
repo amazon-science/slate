@@ -1,0 +1,18 @@
+{
+ "arms": [
+  {
+   "name": "llama31-8b.decision",
+   "pair": "llama31-8b",
+   "repo": "Praveenrajus/Llama-3.1-Tulu-3-8B-DPO-jevify-readout",
+   "revision": "3918311a7754518a1b6a4fcedaccc75440c9eb20",
+   "kind": "jevify"
+  },
+  {
+   "name": "llama31-8b.backbone",
+   "pair": "llama31-8b",
+   "kind": "backbone",
+   "repo": "allenai/Llama-3.1-Tulu-3-8B-DPO",
+   "revision": "a7beb67e33ffd01cc87ac3b46cadc1000985b8db"
+  }
+ ]
+}

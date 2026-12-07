@@ -1,0 +1,18 @@
+{
+ "arms": [
+  {
+   "name": "qwen35-9b.decision",
+   "pair": "qwen35-9b",
+   "repo": "openjev/OpenJev-Flash-9B",
+   "revision": "b77b0fff67c77a76c16d4da50a66d2fdbc124fae",
+   "kind": "openjev"
+  },
+  {
+   "name": "qwen35-9b.backbone",
+   "pair": "qwen35-9b",
+   "kind": "backbone",
+   "repo": "Qwen/Qwen3.5-9B",
+   "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+  }
+ ]
+}

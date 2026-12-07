@@ -1,0 +1,798 @@
+{
+ "summary": {
+  "smollm3-3b.decision": {
+   "task_success": [
+    0.0,
+    0.01,
+    0.0
+   ],
+   "step_accuracy": [
+    0.5268,
+    0.5203,
+    0.5213
+   ],
+   "step_acc_names_tool": 0.5302,
+   "step_acc_other": 0.5339
+  },
+  "smollm3-3b.backbone": {
+   "task_success": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "step_accuracy": [
+    0.366,
+    0.3688,
+    0.3641
+   ],
+   "step_acc_names_tool": 0.3626,
+   "step_acc_other": 0.3738
+  },
+  "qwen3-4b.decision": {
+   "task_success": [
+    0.04,
+    0.05,
+    0.04
+   ],
+   "step_accuracy": [
+    0.7209,
+    0.7255,
+    0.7218
+   ],
+   "step_acc_names_tool": 0.7388,
+   "step_acc_other": 0.733
+  },
+  "qwen3-4b.backbone": {
+   "task_success": [
+    0.04,
+    0.03,
+    0.03
+   ],
+   "step_accuracy": [
+    0.6525,
+    0.6654,
+    0.6534
+   ],
+   "step_acc_names_tool": 0.6667,
+   "step_acc_other": 0.6693
+  },
+  "gemma4-e4b.decision": {
+   "task_success": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "step_accuracy": [
+    0.4455,
+    0.4344,
+    0.4418
+   ],
+   "step_acc_names_tool": 0.2632,
+   "step_acc_other": 0.4856
+  },
+  "gemma4-e4b.backbone": {
+   "task_success": [
+    0.01,
+    0.02,
+    0.02
+   ],
+   "step_accuracy": [
+    0.6405,
+    0.6433,
+    0.6479
+   ],
+   "step_acc_names_tool": 0.5322,
+   "step_acc_other": 0.6794
+  },
+  "llama31-8b.decision": {
+   "task_success": [
+    0.02,
+    0.0,
+    0.01
+   ],
+   "step_accuracy": [
+    0.561,
+    0.5564,
+    0.5665
+   ],
+   "step_acc_names_tool": 0.5419,
+   "step_acc_other": 0.5782
+  },
+  "llama31-8b.backbone": {
+   "task_success": [
+    0.01,
+    0.0,
+    0.0
+   ],
+   "step_accuracy": [
+    0.4288,
+    0.4168,
+    0.414
+   ],
+   "step_acc_names_tool": 0.4211,
+   "step_acc_other": 0.4293
+  },
+  "qwen35-9b.decision": {
+   "task_success": [
+    0.06,
+    0.03,
+    0.05
+   ],
+   "step_accuracy": [
+    0.756,
+    0.7375,
+    0.7495
+   ],
+   "step_acc_names_tool": 0.7388,
+   "step_acc_other": 0.7653
+  },
+  "qwen35-9b.backbone": {
+   "task_success": [
+    0.02,
+    0.04,
+    0.02
+   ],
+   "step_accuracy": [
+    0.695,
+    0.6691,
+    0.6654
+   ],
+   "step_acc_names_tool": 0.6511,
+   "step_acc_other": 0.6937
+  },
+  "gemma4-12b.decision": {
+   "task_success": [
+    0.01,
+    0.0,
+    0.02
+   ],
+   "step_accuracy": [
+    0.5712,
+    0.5536,
+    0.5721
+   ],
+   "step_acc_names_tool": 0.4035,
+   "step_acc_other": 0.6108
+  },
+  "gemma4-12b.backbone": {
+   "task_success": [
+    0.04,
+    0.05,
+    0.06
+   ],
+   "step_accuracy": [
+    0.7468,
+    0.7458,
+    0.7403
+   ],
+   "step_acc_names_tool": 0.7368,
+   "step_acc_other": 0.7503
+  }
+ },
+ "per_category": {
+  "smollm3-3b.decision": {
+   "Gifts & Discount Codes": {
+    "task_success": 0.0,
+    "step_accuracy": 0.5980392156862745
+   },
+   "Pricing Changes": {
+    "task_success": 0.0,
+    "step_accuracy": 0.6299212598425197
+   },
+   "Order & Delivery Changes": {
+    "task_success": 0.0,
+    "step_accuracy": 0.4106280193236715
+   },
+   "Inventory & Sales Analytics": {
+    "task_success": 0.0,
+    "step_accuracy": 0.5769230769230769
+   },
+   "Subscriptions & Returns": {
+    "task_success": 0.0,
+    "step_accuracy": 0.5447154471544715
+   },
+   "Promotions": {
+    "task_success": 0.0,
+    "step_accuracy": 0.7417840375586855
+   },
+   "Product Search & Comparison": {
+    "task_success": 0.0,
+    "step_accuracy": 0.49193548387096775
+   },
+   "Product Information Updates": {
+    "task_success": 0.0,
+    "step_accuracy": 0.49206349206349204
+   },
+   "Customer Questions & Reviews": {
+    "task_success": 0.0,
+    "step_accuracy": 0.3968253968253968
+   },
+   "Pre-purchase Product Questions": {
+    "task_success": 0.0,
+    "step_accuracy": 0.4114114114114114
+   },
+   "Fulfillment & Shipping": {
+    "task_success": 0.02564102564102564,
+    "step_accuracy": 0.4936708860759494
+   }
+  },
+  "smollm3-3b.backbone": {
+   "Gifts & Discount Codes": {
+    "task_success": 0.0,
+    "step_accuracy": 0.4264705882352941
+   },
+   "Pricing Changes": {
+    "task_success": 0.0,
+    "step_accuracy": 0.3963254593175853
+   },
+   "Order & Delivery Changes": {
+    "task_success": 0.0,
+    "step_accuracy": 0.2946859903381642
+   },
+   "Inventory & Sales Analytics": {
+    "task_success": 0.0,
+    "step_accuracy": 0.41346153846153844
+   },
+   "Subscriptions & Returns": {
+    "task_success": 0.0,
+    "step_accuracy": 0.35772357723577236
+   },
+   "Promotions": {
+    "task_success": 0.0,
+    "step_accuracy": 0.431924882629108
+   },
+   "Product Search & Comparison": {
+    "task_success": 0.0,
+    "step_accuracy": 0.3548387096774194
+   },
+   "Product Information Updates": {
+    "task_success": 0.0,
+    "step_accuracy": 0.3373015873015873
+   },
+   "Customer Questions & Reviews": {
+    "task_success": 0.0,
+    "step_accuracy": 0.373015873015873
+   },
+   "Pre-purchase Product Questions": {
+    "task_success": 0.0,
+    "step_accuracy": 0.3333333333333333
+   },
+   "Fulfillment & Shipping": {
+    "task_success": 0.0,
+    "step_accuracy": 0.33544303797468356
+   }
+  },
+  "qwen3-4b.decision": {
+   "Gifts & Discount Codes": {
+    "task_success": 0.16666666666666666,
+    "step_accuracy": 0.8333333333333334
+   },
+   "Pricing Changes": {
+    "task_success": 0.09090909090909091,
+    "step_accuracy": 0.7926509186351706
+   },
+   "Order & Delivery Changes": {
+    "task_success": 0.0,
+    "step_accuracy": 0.6231884057971014
+   },
+   "Inventory & Sales Analytics": {
+    "task_success": 0.06666666666666667,
+    "step_accuracy": 0.6923076923076923
+   },
+   "Subscriptions & Returns": {
+    "task_success": 0.0,
+    "step_accuracy": 0.7073170731707317
+   },
+   "Promotions": {
+    "task_success": 0.05555555555555555,
+    "step_accuracy": 0.8685446009389671
+   },
+   "Product Search & Comparison": {
+    "task_success": 0.05555555555555555,
+    "step_accuracy": 0.717741935483871
+   },
+   "Product Information Updates": {
+    "task_success": 0.08333333333333333,
+    "step_accuracy": 0.7777777777777778
+   },
+   "Customer Questions & Reviews": {
+    "task_success": 0.0,
+    "step_accuracy": 0.623015873015873
+   },
+   "Pre-purchase Product Questions": {
+    "task_success": 0.0,
+    "step_accuracy": 0.6756756756756757
+   },
+   "Fulfillment & Shipping": {
+    "task_success": 0.0,
+    "step_accuracy": 0.6856540084388185
+   }
+  },
+  "qwen3-4b.backbone": {
+   "Gifts & Discount Codes": {
+    "task_success": 0.05555555555555555,
+    "step_accuracy": 0.7450980392156863
+   },
+   "Pricing Changes": {
+    "task_success": 0.0,
+    "step_accuracy": 0.6771653543307087
+   },
+   "Order & Delivery Changes": {
+    "task_success": 0.047619047619047616,
+    "step_accuracy": 0.5942028985507246
+   },
+   "Inventory & Sales Analytics": {
+    "task_success": 0.06666666666666667,
+    "step_accuracy": 0.6634615384615384
+   },
+   "Subscriptions & Returns": {
+    "task_success": 0.0,
+    "step_accuracy": 0.6707317073170732
+   },
+   "Promotions": {
+    "task_success": 0.0,
+    "step_accuracy": 0.7230046948356808
+   },
+   "Product Search & Comparison": {
+    "task_success": 0.027777777777777776,
+    "step_accuracy": 0.6182795698924731
+   },
+   "Product Information Updates": {
+    "task_success": 0.08333333333333333,
+    "step_accuracy": 0.6904761904761905
+   },
+   "Customer Questions & Reviews": {
+    "task_success": 0.0,
+    "step_accuracy": 0.5912698412698413
+   },
+   "Pre-purchase Product Questions": {
+    "task_success": 0.030303030303030304,
+    "step_accuracy": 0.6456456456456456
+   },
+   "Fulfillment & Shipping": {
+    "task_success": 0.05128205128205128,
+    "step_accuracy": 0.6455696202531646
+   }
+  },
+  "gemma4-e4b.decision": {
+   "Gifts & Discount Codes": {
+    "task_success": 0.0,
+    "step_accuracy": 0.46568627450980393
+   },
+   "Pricing Changes": {
+    "task_success": 0.0,
+    "step_accuracy": 0.5170603674540682
+   },
+   "Order & Delivery Changes": {
+    "task_success": 0.0,
+    "step_accuracy": 0.3864734299516908
+   },
+   "Inventory & Sales Analytics": {
+    "task_success": 0.0,
+    "step_accuracy": 0.4583333333333333
+   },
+   "Subscriptions & Returns": {
+    "task_success": 0.0,
+    "step_accuracy": 0.43902439024390244
+   },
+   "Promotions": {
+    "task_success": 0.0,
+    "step_accuracy": 0.49765258215962443
+   },
+   "Product Search & Comparison": {
+    "task_success": 0.0,
+    "step_accuracy": 0.5564516129032258
+   },
+   "Product Information Updates": {
+    "task_success": 0.0,
+    "step_accuracy": 0.2857142857142857
+   },
+   "Customer Questions & Reviews": {
+    "task_success": 0.0,
+    "step_accuracy": 0.32936507936507936
+   },
+   "Pre-purchase Product Questions": {
+    "task_success": 0.0,
+    "step_accuracy": 0.43543543543543545
+   },
+   "Fulfillment & Shipping": {
+    "task_success": 0.0,
+    "step_accuracy": 0.4092827004219409
+   }
+  },
+  "gemma4-e4b.backbone": {
+   "Gifts & Discount Codes": {
+    "task_success": 0.16666666666666666,
+    "step_accuracy": 0.7647058823529411
+   },
+   "Pricing Changes": {
+    "task_success": 0.030303030303030304,
+    "step_accuracy": 0.6692913385826772
+   },
+   "Order & Delivery Changes": {
+    "task_success": 0.0,
+    "step_accuracy": 0.6183574879227053
+   },
+   "Inventory & Sales Analytics": {
+    "task_success": 0.0,
+    "step_accuracy": 0.6153846153846154
+   },
+   "Subscriptions & Returns": {
+    "task_success": 0.0,
+    "step_accuracy": 0.6666666666666666
+   },
+   "Promotions": {
+    "task_success": 0.0,
+    "step_accuracy": 0.6666666666666666
+   },
+   "Product Search & Comparison": {
+    "task_success": 0.027777777777777776,
+    "step_accuracy": 0.7096774193548387
+   },
+   "Product Information Updates": {
+    "task_success": 0.0,
+    "step_accuracy": 0.623015873015873
+   },
+   "Customer Questions & Reviews": {
+    "task_success": 0.0,
+    "step_accuracy": 0.5595238095238095
+   },
+   "Pre-purchase Product Questions": {
+    "task_success": 0.0,
+    "step_accuracy": 0.6006006006006006
+   },
+   "Fulfillment & Shipping": {
+    "task_success": 0.0,
+    "step_accuracy": 0.6139240506329114
+   }
+  },
+  "llama31-8b.decision": {
+   "Gifts & Discount Codes": {
+    "task_success": 0.0,
+    "step_accuracy": 0.6225490196078431
+   },
+   "Pricing Changes": {
+    "task_success": 0.06060606060606061,
+    "step_accuracy": 0.6614173228346457
+   },
+   "Order & Delivery Changes": {
+    "task_success": 0.0,
+    "step_accuracy": 0.5024154589371981
+   },
+   "Inventory & Sales Analytics": {
+    "task_success": 0.0,
+    "step_accuracy": 0.6089743589743589
+   },
+   "Subscriptions & Returns": {
+    "task_success": 0.0,
+    "step_accuracy": 0.540650406504065
+   },
+   "Promotions": {
+    "task_success": 0.0,
+    "step_accuracy": 0.7230046948356808
+   },
+   "Product Search & Comparison": {
+    "task_success": 0.0,
+    "step_accuracy": 0.5833333333333334
+   },
+   "Product Information Updates": {
+    "task_success": 0.0,
+    "step_accuracy": 0.5714285714285714
+   },
+   "Customer Questions & Reviews": {
+    "task_success": 0.0,
+    "step_accuracy": 0.3373015873015873
+   },
+   "Pre-purchase Product Questions": {
+    "task_success": 0.030303030303030304,
+    "step_accuracy": 0.5555555555555556
+   },
+   "Fulfillment & Shipping": {
+    "task_success": 0.0,
+    "step_accuracy": 0.4873417721518987
+   }
+  },
+  "llama31-8b.backbone": {
+   "Gifts & Discount Codes": {
+    "task_success": 0.0,
+    "step_accuracy": 0.45098039215686275
+   },
+   "Pricing Changes": {
+    "task_success": 0.030303030303030304,
+    "step_accuracy": 0.5380577427821522
+   },
+   "Order & Delivery Changes": {
+    "task_success": 0.0,
+    "step_accuracy": 0.357487922705314
+   },
+   "Inventory & Sales Analytics": {
+    "task_success": 0.0,
+    "step_accuracy": 0.483974358974359
+   },
+   "Subscriptions & Returns": {
+    "task_success": 0.0,
+    "step_accuracy": 0.45528455284552843
+   },
+   "Promotions": {
+    "task_success": 0.0,
+    "step_accuracy": 0.6572769953051644
+   },
+   "Product Search & Comparison": {
+    "task_success": 0.0,
+    "step_accuracy": 0.3709677419354839
+   },
+   "Product Information Updates": {
+    "task_success": 0.0,
+    "step_accuracy": 0.39285714285714285
+   },
+   "Customer Questions & Reviews": {
+    "task_success": 0.0,
+    "step_accuracy": 0.21825396825396826
+   },
+   "Pre-purchase Product Questions": {
+    "task_success": 0.0,
+    "step_accuracy": 0.2822822822822823
+   },
+   "Fulfillment & Shipping": {
+    "task_success": 0.0,
+    "step_accuracy": 0.4282700421940928
+   }
+  },
+  "qwen35-9b.decision": {
+   "Gifts & Discount Codes": {
+    "task_success": 0.1111111111111111,
+    "step_accuracy": 0.8235294117647058
+   },
+   "Pricing Changes": {
+    "task_success": 0.0,
+    "step_accuracy": 0.7769028871391076
+   },
+   "Order & Delivery Changes": {
+    "task_success": 0.09523809523809523,
+    "step_accuracy": 0.7101449275362319
+   },
+   "Inventory & Sales Analytics": {
+    "task_success": 0.0,
+    "step_accuracy": 0.7339743589743589
+   },
+   "Subscriptions & Returns": {
+    "task_success": 0.041666666666666664,
+    "step_accuracy": 0.7479674796747967
+   },
+   "Promotions": {
+    "task_success": 0.05555555555555555,
+    "step_accuracy": 0.812206572769953
+   },
+   "Product Search & Comparison": {
+    "task_success": 0.05555555555555555,
+    "step_accuracy": 0.7580645161290323
+   },
+   "Product Information Updates": {
+    "task_success": 0.16666666666666666,
+    "step_accuracy": 0.7936507936507936
+   },
+   "Customer Questions & Reviews": {
+    "task_success": 0.0,
+    "step_accuracy": 0.6666666666666666
+   },
+   "Pre-purchase Product Questions": {
+    "task_success": 0.0,
+    "step_accuracy": 0.7057057057057057
+   },
+   "Fulfillment & Shipping": {
+    "task_success": 0.05128205128205128,
+    "step_accuracy": 0.7278481012658228
+   }
+  },
+  "qwen35-9b.backbone": {
+   "Gifts & Discount Codes": {
+    "task_success": 0.16666666666666666,
+    "step_accuracy": 0.8088235294117647
+   },
+   "Pricing Changes": {
+    "task_success": 0.0,
+    "step_accuracy": 0.7191601049868767
+   },
+   "Order & Delivery Changes": {
+    "task_success": 0.0,
+    "step_accuracy": 0.5990338164251208
+   },
+   "Inventory & Sales Analytics": {
+    "task_success": 0.0,
+    "step_accuracy": 0.6666666666666666
+   },
+   "Subscriptions & Returns": {
+    "task_success": 0.08333333333333333,
+    "step_accuracy": 0.7317073170731707
+   },
+   "Promotions": {
+    "task_success": 0.0,
+    "step_accuracy": 0.6948356807511737
+   },
+   "Product Search & Comparison": {
+    "task_success": 0.027777777777777776,
+    "step_accuracy": 0.6639784946236559
+   },
+   "Product Information Updates": {
+    "task_success": 0.08333333333333333,
+    "step_accuracy": 0.6666666666666666
+   },
+   "Customer Questions & Reviews": {
+    "task_success": 0.0,
+    "step_accuracy": 0.6190476190476191
+   },
+   "Pre-purchase Product Questions": {
+    "task_success": 0.0,
+    "step_accuracy": 0.6066066066066066
+   },
+   "Fulfillment & Shipping": {
+    "task_success": 0.0,
+    "step_accuracy": 0.6835443037974683
+   }
+  },
+  "gemma4-12b.decision": {
+   "Gifts & Discount Codes": {
+    "task_success": 0.0,
+    "step_accuracy": 0.6372549019607843
+   },
+   "Pricing Changes": {
+    "task_success": 0.0,
+    "step_accuracy": 0.6220472440944882
+   },
+   "Order & Delivery Changes": {
+    "task_success": 0.0,
+    "step_accuracy": 0.4782608695652174
+   },
+   "Inventory & Sales Analytics": {
+    "task_success": 0.0,
+    "step_accuracy": 0.5416666666666666
+   },
+   "Subscriptions & Returns": {
+    "task_success": 0.0,
+    "step_accuracy": 0.5650406504065041
+   },
+   "Promotions": {
+    "task_success": 0.0,
+    "step_accuracy": 0.6572769953051644
+   },
+   "Product Search & Comparison": {
+    "task_success": 0.08333333333333333,
+    "step_accuracy": 0.6048387096774194
+   },
+   "Product Information Updates": {
+    "task_success": 0.0,
+    "step_accuracy": 0.5238095238095238
+   },
+   "Customer Questions & Reviews": {
+    "task_success": 0.0,
+    "step_accuracy": 0.47619047619047616
+   },
+   "Pre-purchase Product Questions": {
+    "task_success": 0.0,
+    "step_accuracy": 0.5645645645645646
+   },
+   "Fulfillment & Shipping": {
+    "task_success": 0.0,
+    "step_accuracy": 0.5421940928270043
+   }
+  },
+  "gemma4-12b.backbone": {
+   "Gifts & Discount Codes": {
+    "task_success": 0.2222222222222222,
+    "step_accuracy": 0.8235294117647058
+   },
+   "Pricing Changes": {
+    "task_success": 0.030303030303030304,
+    "step_accuracy": 0.7480314960629921
+   },
+   "Order & Delivery Changes": {
+    "task_success": 0.0,
+    "step_accuracy": 0.7101449275362319
+   },
+   "Inventory & Sales Analytics": {
+    "task_success": 0.0,
+    "step_accuracy": 0.657051282051282
+   },
+   "Subscriptions & Returns": {
+    "task_success": 0.041666666666666664,
+    "step_accuracy": 0.8048780487804879
+   },
+   "Promotions": {
+    "task_success": 0.1111111111111111,
+    "step_accuracy": 0.8591549295774648
+   },
+   "Product Search & Comparison": {
+    "task_success": 0.08333333333333333,
+    "step_accuracy": 0.728494623655914
+   },
+   "Product Information Updates": {
+    "task_success": 0.08333333333333333,
+    "step_accuracy": 0.8055555555555556
+   },
+   "Customer Questions & Reviews": {
+    "task_success": 0.041666666666666664,
+    "step_accuracy": 0.746031746031746
+   },
+   "Pre-purchase Product Questions": {
+    "task_success": 0.0,
+    "step_accuracy": 0.6426426426426426
+   },
+   "Fulfillment & Shipping": {
+    "task_success": 0.02564102564102564,
+    "step_accuracy": 0.7468354430379747
+   }
+  }
+ },
+ "errors": {
+  "smollm3-3b.decision": {
+   "correct": 1697,
+   "wrong tool": 1443,
+   "no tool on a tool step": 41,
+   "tool on a no-tool step": 65
+  },
+  "smollm3-3b.backbone": {
+   "correct": 1189,
+   "wrong tool": 1885,
+   "no tool on a tool step": 112,
+   "tool on a no-tool step": 60
+  },
+  "qwen3-4b.decision": {
+   "correct": 2346,
+   "wrong tool": 845,
+   "tool on a no-tool step": 54,
+   "no tool on a tool step": 1
+  },
+  "qwen3-4b.backbone": {
+   "correct": 2133,
+   "wrong tool": 1017,
+   "no tool on a tool step": 36,
+   "tool on a no-tool step": 60
+  },
+  "gemma4-e4b.decision": {
+   "wrong tool": 1750,
+   "correct": 1430,
+   "tool on a no-tool step": 66
+  },
+  "gemma4-e4b.backbone": {
+   "correct": 2090,
+   "wrong tool": 1089,
+   "tool on a no-tool step": 61,
+   "no tool on a tool step": 6
+  },
+  "llama31-8b.decision": {
+   "correct": 1822,
+   "wrong tool": 1214,
+   "no tool on a tool step": 146,
+   "tool on a no-tool step": 64
+  },
+  "llama31-8b.backbone": {
+   "correct": 1363,
+   "wrong tool": 1808,
+   "tool on a no-tool step": 64,
+   "no tool on a tool step": 11
+  },
+  "qwen35-9b.decision": {
+   "correct": 2427,
+   "wrong tool": 738,
+   "tool on a no-tool step": 59,
+   "no tool on a tool step": 22
+  },
+  "qwen35-9b.backbone": {
+   "correct": 2196,
+   "wrong tool": 916,
+   "no tool on a tool step": 80,
+   "tool on a no-tool step": 54
+  },
+  "gemma4-12b.decision": {
+   "wrong tool": 1344,
+   "correct": 1836,
+   "tool on a no-tool step": 66
+  },
+  "gemma4-12b.backbone": {
+   "correct": 2416,
+   "wrong tool": 733,
+   "no tool on a tool step": 68,
+   "tool on a no-tool step": 29
+  }
+ }
+}
